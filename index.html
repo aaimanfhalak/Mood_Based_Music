@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EmotionFlow 🎧</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🎧 EmotionFlow</h1>
+
+<div class="container">
+
+  <input id="chatInput" placeholder="How are you feeling today?">
+
+  <select id="lang">
+    <option value="all">All</option>
+    <option value="hindi">Hindi</option>
+    <option value="english">English</option>
+    <option value="telugu">Telugu</option>
+    <option value="tamil">Tamil</option>
+    <option value="instrumental">Instrumental</option>
+  </select>
+
+  <br>
+
+  <button onclick="chatDJ()">Start Therapy</button>
+  <button onclick="boostMood()">Boost Mood 🚀</button>
+
+  <!-- 🎭 Mood Journey -->
+  <div id="visual"></div>
+
+  <!-- 🎧 Now Playing -->
+  <div id="nowCard"></div>
+
+  <!-- 💡 Why -->
+  <div id="why"></div>
+
+  <!-- 🎮 Controls -->
+  <div class="controls">
+    <button onclick="prevSong()">⏮</button>
+    <button onclick="togglePlay()">⏯</button>
+    <button onclick="nextSong()">⏭</button>
+  </div>
+
+  <!-- ⏳ LOADER -->
+  <div id="loader">🎧 Loading player...</div>
+
+  <!-- 🎥 Player -->
+  <div id="player"></div>
+
+  <!-- 🎵 Album Cards -->
+  <div id="songCards"></div>
+
+  <!-- 📊 Stats -->
+  <div id="stats"></div>
+
+</div>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
